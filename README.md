@@ -1,16 +1,25 @@
-## Hi there 👋
+# About me
 
-<!--
-**NguyenDat1101/NguyenDat1101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Reverse Engineering, Binary Exploitation, Low-Level Systems.
+I focus on binary analysis, x86/x86-64 disassembly, low-level systems programming.
 
-Here are some ideas to get you started:
+## Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** C, C++, x86-64 Assembly, Python
+
+**Disassemblers & Decompilers:** Ghidra, IDA, Binary Ninja
+
+**Debuggers & Dynamic Analysis:** GDB , strace, ltrace, Unicorn, Capstone
+
+## Current Focus
+
+Malware analysis and code deobfuscation techniques.
+
+Memory corruption vulnerabilities and modern Linux mitigations.
+
+Building lightweight command-line tools and network services in Assembly and C.
+
+## Contact
+
+* **GitHub:** [github.com/NguyenDat1101](https://github.com/NguyenDat1101)
+* **Email:** nguyenminhdat160407@gmail.com
