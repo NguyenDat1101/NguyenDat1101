@@ -21,7 +21,7 @@ Building lightweight command-line tools and network services in Assembly and C.
 
 ## Contact
 
-**Facebook:** [www.facebook.com/A1pple/](https://www.facebook.com/A1pple/)
+**Facebook:** [facebook.com/A1pple/](https://www.facebook.com/A1pple/)
 
 **Email:** nguyenminhdat160407@gmail.com
 
