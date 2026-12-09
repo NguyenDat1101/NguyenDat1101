@@ -25,4 +25,4 @@ Building lightweight command-line tools and network services in Assembly and C.
 
 **Email:** nguyenminhdat160407@gmail.com
 
-**PwnCollege:** [https://pwn.college/hacker/](https://pwn.college/hacker/217260)
+**PwnCollege:** https://pwn.college/hacker/217260
